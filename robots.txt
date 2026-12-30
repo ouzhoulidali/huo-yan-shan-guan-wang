@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ouzhoulidali.github.io/huo-yan-shan-guan-wang/sitemap.xml
